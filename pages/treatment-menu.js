@@ -788,31 +788,40 @@ export default function Home() {
 
                   <div className="tab-pane fade" id="pills-ritual">
                     <div className="row">
-                      <div className="col-sm-12">
-                        <h2 className="treatment-heading mb24">
-                          MAKE YOUR OWN RELAXING RITUAL
-                        </h2>
-                      </div>
-                      <div className="col-sm-8 mx-auto mb30">
-                        <img
-                          src="https://res.cloudinary.com/dnnrll6sl/image/upload/v1672125532/Re%20Day%20Spa%20Website/main-hero_etj9ir.jpg"
-                          className="img-fluid mb30"
-                        />
+                      <div className="col-sm-6 mx-auto mb30"><div className="d-inline-block position-relative text-white">
+  
+                        <img src="https://res.cloudinary.com/dnnrll6sl/image/upload/v1790822211/Re%20Day%20Spa%20Website/hand-applying-scrub_xblexh.jpg" className="img-fluid"/>
+
+                          <div className="bottom-0 p-4 position-absolute">
+                            <p className="sm-heading">Body Revive</p>
+                            <p className="">Our spa-goesrs{`'`} favourite pick! Massage is a spa essential, buy why stop there? Add a refreshing body exfoliation for that extra touch of renewal. Feel lighter, smoother, and completely refreshed from head to toe, with relaxed muiscles and soft, polished skin.</p>
+                          </div>
+                        </div>
                       </div>
                       <div className="col-sm-7 mx-auto mb30 mt-0 text-center">
-                        <p className="italic green mb-0">
-                          Every body is different, and so is every need
+                        <p className="font-medium green">105 mins <br /> 680 IDR</p>
+                        <p className="green italic mb-0">Treatment Steps</p>
+                        <p>60 mins Balinese Massage + 45 mins Body Scrub of your choice</p>
+                        <p className="ft-12 lh-base mb-0">
+                          <strong className="green">Upgrade:</strong>
                         </p>
-                        <p>
-                          Create a spa experience that feels right for you by
-                          combining a minimum of two different treatments into
-                          one personalized package.
-                        </p>
-                        <p>
-                          With a minimum total duration of 120 minutes, you{`’`}
-                          ll enjoy a perfectly balanced, deeply relaxing
-                          experience—designed around what your body truly needs.
-                        </p>
+                        <div className="ft-12 lh-base">
+                          
+                          <div className="row">
+                            <div className="col-md-6">Change to 90 mins Balinese Massage</div>
+                            <div className="col-md-6 green">+ 130 IDR</div>
+                          </div>
+
+                          <div className="row">
+                            <div className="col-md-6">Change to 60 mins Deep Tissue Massage</div>
+                            <div className="col-md-6 green">+ 30 IDR</div>
+                          </div>
+
+                          <div className="row">
+                            <div className="col-md-6">Change to 90 mins Deep Tissue Massage</div>
+                            <div className="col-md-6 green">+ 150 IDR</div>
+                          </div>
+                        </div>
                       </div>
                       <div className="col-sm-12 small italic text-center">
                         <p className="green mb-0">
