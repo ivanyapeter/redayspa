@@ -813,10 +813,6 @@ export default function Home() {
                           ll enjoy a perfectly balanced, deeply relaxing
                           experience—designed around what your body truly needs.
                         </p>
-                        <p>
-                          <strong>Enjoy 15% off per person</strong> when you
-                          build your own spa package.
-                        </p>
                       </div>
                       <div className="col-sm-12 small italic text-center">
                         <p className="green mb-0">
