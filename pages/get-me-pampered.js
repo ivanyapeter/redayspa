@@ -6,16 +6,16 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="Get Me Pampered - Re Day Spa Bali | Luxury Spa Treatments in Seminyak"
-        description="Experience ultimate relaxation at Re Day Spa Bali. Book your luxury spa treatments in Seminyak. Professional Balinese massage, facials, and body treatments for complete rejuvenation."
-        keywords="spa bali, massage seminyak, balinese massage, spa treatment bali, re day spa, luxury spa bali, spa seminyak, massage treatment bali"
-        author="Re Day Spa"
-        ogTitle="Get Me Pampered - Re Day Spa Bali | Luxury Spa Treatments in Seminyak"
+        title="Get Me Pampered - Re Massage Studio Bali | Luxury Spa Treatments in Seminyak"
+        description="Experience ultimate relaxation at Re Massage Studio Bali. Book your luxury spa treatments in Seminyak. Professional Balinese massage, facials, and body treatments for complete rejuvenation."
+        keywords="spa bali, massage seminyak, balinese massage, spa treatment bali, Re Massage Studio, luxury spa bali, spa seminyak, massage treatment bali"
+        author="Re Massage Studio"
+        ogTitle="Get Me Pampered - Re Massage Studio Bali | Luxury Spa Treatments in Seminyak"
         ogType="website"
         ogUrl="https://remassagestudio.com/get-me-pampered"
         ogImage="https://res.cloudinary.com/dnnrll6sl/image/upload/v1703994196/main-hero_quxs5t.jpg"
-        ogDescription="Experience ultimate relaxation at Re Day Spa Bali. Book your luxury spa treatments in Seminyak. Professional Balinese massage, facials, and body treatments for complete rejuvenation."
-        ogSiteName="Re Day Spa"
+        ogDescription="Experience ultimate relaxation at Re Massage Studio Bali. Book your luxury spa treatments in Seminyak. Professional Balinese massage, facials, and body treatments for complete rejuvenation."
+        ogSiteName="Re Massage Studio"
         canonicalUrl="https://remassagestudio.com/get-me-pampered"
       />
 
@@ -30,7 +30,7 @@ export default function Home() {
                       <img
                         src="https://res.cloudinary.com/dnnrll6sl/image/upload/v1704902543/logo-green_rfi8ls.svg"
                         className="w-25"
-                        alt="re day spa logo"
+                        alt="Re Massage Studio logo"
                       />
                     </a>
                   </Link>
