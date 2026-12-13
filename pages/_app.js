@@ -15,7 +15,7 @@ function MyApp({ Component, pageProps }) {
       {gaId && (
         <>
           <Script
-            src={`https://googletagmanager.com{gaId}`}
+            src={"https://googletagmanager.com" + gaId}
             strategy="afterInteractive"
           />
           <Script id="google-analytics" strategy="afterInteractive">
