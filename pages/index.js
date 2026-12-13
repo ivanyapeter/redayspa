@@ -655,23 +655,6 @@ export default function Home() {
         </div>
         */}
 
-        <div className="container">
-          {/** <!-- Global site tag (gtag.js) - Google Analytics --> */}
-          <Script
-            src="https://www.googletagmanager.com/gtag/js?id=G-R4VTT4WEGS"
-            strategy="afterInteractive"
-          />
-          <Script id="google-analytics" strategy="afterInteractive">
-            {`
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){window.dataLayer.push(arguments);}
-              gtag('js', new Date());
-
-              gtag('config', 'G-R4VTT4WEGS');
-            `}
-          </Script>
-        </div>
-
         <script src="js/vendor/jquery-3.5.1.min.js"></script>
         <script src="js/vendor/bootstrap.bundle.min.js"></script>
         <script src="js/vendor/modernizr-3.11.2.min.js"></script>
