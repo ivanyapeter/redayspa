@@ -17,22 +17,12 @@ const Footer = () => {
         <ul className="social">
           <li>
             <a
-              href="https://www.facebook.com/pages/Re-Day-Spa/821996157852429"
+              href="https://www.facebook.com/remassagestudio"
               target="_blank"
               className="social-link"
               rel="noreferrer"
             >
               <img src="img/ico-facebook.svg" className="img-fluid" />
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://twitter.com/ReDaySpa"
-              className="social-link"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <img src="img/ico-twitter.svg" className="img-fluid" />
             </a>
           </li>
           <li>
