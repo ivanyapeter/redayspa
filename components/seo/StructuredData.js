@@ -9,7 +9,7 @@ export default function StructuredData({ type }) {
           "@type": "DaySpa",
           name: "Re Massage Studio",
           description:
-            "Authentic Balinese spa treatments in Seminyak, Bali. Traditional and contemporary wellness treatments for ultimate relaxation and rejuvenation.",
+            "Authentic Balinese spa treatments in Petitenget, Seminyak, Bali. Traditional and contemporary wellness treatments for ultimate relaxation and rejuvenation.",
           url: "https://remassagestudio.com",
           telephone: "+62-822-6669-8020",
           email: "care@remassagestudio.com",
@@ -26,13 +26,15 @@ export default function StructuredData({ type }) {
             latitude: "-8.676446",
             longitude: "115.153198",
           },
-          openingHours: "Mo-Su 10:00-22:00",
+          openingHours: "Mo-Su 10:00-23:00",
           priceRange: "$$",
-          image: ["https://cloudinary.com", "https://cloudinary.com"],
+          image: [
+            "https://res.cloudinary.com/dnnrll6sl/image/upload/v1703994196/main-hero_quxs5t.jpg",
+            "https://res.cloudinary.com/dsq21hpwn/image/upload/v1672385242/Re%20Day%20Spa/treatment-1_bucbix.jpg",
+          ],
           sameAs: [
-            "https://facebook.com",
-            "https://twitter.com",
-            "https://instagram.com",
+            "https://www.facebook.com/remassagestudio/",
+            "https://www.instagram.com/remassagestudio/",
           ],
           hasOfferCatalog: {
             "@type": "OfferCatalog",
@@ -730,7 +732,7 @@ export default function StructuredData({ type }) {
           aggregateRating: {
             "@type": "AggregateRating",
             ratingValue: "4.5",
-            reviewCount: "615",
+            reviewCount: "727",
           },
         };
       case "FAQPage":
