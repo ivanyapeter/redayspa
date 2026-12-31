@@ -9,7 +9,7 @@ export default function StructuredData({ type }) {
           "@type": "DaySpa",
           name: "Re Massage Studio",
           description:
-            "Authentic Balinese spa treatments in Petitenget, Seminyak, Bali. Traditional and contemporary wellness treatments for ultimate relaxation and rejuvenation.",
+            "Authentic Balinese massage and day spa treatments in Petitenget, Seminyak, Bali. Traditional and contemporary wellness treatments crafted with local ingredients for ultimate relaxation and rejuvenation.",
           url: "https://remassagestudio.com",
           telephone: "+62-822-6669-8020",
           email: "care@remassagestudio.com",
@@ -38,125 +38,17 @@ export default function StructuredData({ type }) {
           ],
           hasOfferCatalog: {
             "@type": "OfferCatalog",
-            name: "Spa Services",
+            name: "Spa Services - 2027 Menu",
             itemListElement: [
-              // BODY MASSAGE
+              // BED MASSAGES
               {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Balinese Massage",
+                  name: "Gentle Relaxation (Soft Pressure Aromatherapy Massage)",
                   description:
-                    "Traditional Balinese techniques applying acupressure, kneading and invigorating hand movements with blended oil to stimulate blood circulation and relax your entire body.",
-                  category: "Massage",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "60 minutes",
-                    price: "330000",
-                    priceCurrency: "IDR",
-                  },
-                  {
-                    "@type": "Offer",
-                    name: "90 minutes",
-                    price: "470000",
-                    priceCurrency: "IDR",
-                  },
-                  {
-                    "@type": "Offer",
-                    name: "120 minutes",
-                    price: "600000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "RĒ Signature Massage",
-                  description:
-                    "Gentle massage utilizing warm, aromatic oil, flowing strokes, warm beads compress, and eye steam mask to promote deep relaxation.",
-                  category: "Massage",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "90 minutes",
-                    price: "530000",
-                    priceCurrency: "IDR",
-                  },
-                  {
-                    "@type": "Offer",
-                    name: "120 minutes",
-                    price: "680000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Deep Tissue Rubdown",
-                  description:
-                    "Designed to restore deep muscle layers and connective tissue to release tension, reduce stress, and improve flexibility with gentle stretching.",
-                  category: "Massage",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "60 minutes",
-                    price: "370000",
-                    priceCurrency: "IDR",
-                  },
-                  {
-                    "@type": "Offer",
-                    name: "90 minutes",
-                    price: "530000",
-                    priceCurrency: "IDR",
-                  },
-                  {
-                    "@type": "Offer",
-                    name: "120 minutes",
-                    price: "680000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Dry Massage",
-                  description:
-                    "Oil-free massage with finger pressure technique focusing on meridian lines and nerve flow from head to toe.",
-                  category: "Massage",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "60 minutes",
-                    price: "370000",
-                    priceCurrency: "IDR",
-                  },
-                  {
-                    "@type": "Offer",
-                    name: "90 minutes",
-                    price: "530000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Gentle Maternity Massage",
-                  description:
-                    "Gentle side-lying massage for moms-to-be after the first trimester using pregnancy-safe aromatic oils.",
-                  category: "Massage",
+                    "Our aromatherapy relaxation massage, designed to quiet the mind and soothe the body through gentle, flowing strokes with aromatic oil.",
+                  category: "Bed Massages",
                 },
                 offers: [
                   {
@@ -168,7 +60,13 @@ export default function StructuredData({ type }) {
                   {
                     "@type": "Offer",
                     name: "90 minutes",
-                    price: "500000",
+                    price: "490000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
+                    name: "120 minutes",
+                    price: "630000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -177,22 +75,58 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Warm Stone Massage",
+                  name: "Balanced Traditional Massage (Balinese Medium Pressure)",
                   description:
-                    "Warm volcanic stones from Mt. Batur placed at relaxation points accompanied by gentle to firm massage to reach deeper muscle layers.",
-                  category: "Massage",
+                    "Inspired by traditional Balinese massage techniques, combining acupressure, kneading, and rhythmic hand movements to ease muscle tension and improve circulation.",
+                  category: "Bed Massages",
                 },
                 offers: [
                   {
                     "@type": "Offer",
+                    name: "60 minutes",
+                    price: "350000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
                     name: "90 minutes",
-                    price: "570000",
+                    price: "490000",
                     priceCurrency: "IDR",
                   },
                   {
                     "@type": "Offer",
                     name: "120 minutes",
-                    price: "720000",
+                    price: "630000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Deeply Restorative (Deep Tissue Strong Pressure)",
+                  description:
+                    "Firmer, intensive massage working on deeper muscle layers using focused pressure, targeted deep tissue techniques, and gentle assisted stretching.",
+                  category: "Bed Massages",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "60 minutes",
+                    price: "390000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
+                    name: "90 minutes",
+                    price: "550000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
+                    name: "120 minutes",
+                    price: "700000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -203,20 +137,20 @@ export default function StructuredData({ type }) {
                   "@type": "Service",
                   name: "Four Hands Massage",
                   description:
-                    "Choreographed Balinese massage technique performed by two therapists simultaneously in harmony.",
-                  category: "Massage",
+                    "Synchronized relaxation performed by two therapists moving in Balinese rhythm for twice the release and deep, effortless relaxation.",
+                  category: "Bed Massages",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "90 minutes",
-                    price: "800000",
+                    price: "850000",
                     priceCurrency: "IDR",
                   },
                   {
                     "@type": "Offer",
                     name: "120 minutes",
-                    price: "990000",
+                    price: "1000000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -225,10 +159,10 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Lomi Lomi Massage",
+                  name: "Hot Stone Massage",
                   description:
-                    "Flowing, rhythmic massage using long, continuous wave-like strokes to release deep-seated tension.",
-                  category: "Massage",
+                    "Traditional Balinese massage enhanced with warm volcanic stones from Mt. Batur to melt away stubborn tension along key energy points.",
+                  category: "Bed Massages",
                 },
                 offers: [
                   {
@@ -240,7 +174,68 @@ export default function StructuredData({ type }) {
                   {
                     "@type": "Offer",
                     name: "120 minutes",
-                    price: "720000",
+                    price: "730000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Dry Massage",
+                  description:
+                    "Targeted oil-free finger-pressure work along meridian lines to release blockages, improve nerve flow, and rebalance your body from head to toe.",
+                  category: "Bed Massages",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "60 minutes",
+                    price: "390000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
+                    name: "90 minutes",
+                    price: "550000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              // SOFA MASSAGES
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Customize Your Own Sofa Massage (Tech Neck Relief, Happy Feet Massage, or Intuitive Head Massage)",
+                  description:
+                    "Choose any combination of our sofa massages: Tech Neck Relief, Happy Feet Massage, or Intuitive Head Massage.",
+                  category: "Sofa Massages",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "30 minutes (single treatment only, cannot be split)",
+                    price: "180000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
+                    name: "60 minutes",
+                    price: "310000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
+                    name: "90 minutes",
+                    price: "450000",
+                    priceCurrency: "IDR",
+                  },
+                  {
+                    "@type": "Offer",
+                    name: "120 minutes",
+                    price: "600000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -251,20 +246,20 @@ export default function StructuredData({ type }) {
                   "@type": "Service",
                   name: "Feet Warmth Therapy",
                   description:
-                    "Revitalizing combination of signature foot massage and soothing warm stones to enhance circulation and relieve soreness.",
-                  category: "Massage",
+                    "Foot and calf massage paired with warm volcanic stones to melt deep soreness and boost circulation.",
+                  category: "Sofa Massages",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "60 minutes",
-                    price: "330000",
+                    price: "350000",
                     priceCurrency: "IDR",
                   },
                   {
                     "@type": "Offer",
                     name: "90 minutes",
-                    price: "470000",
+                    price: "490000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -273,41 +268,35 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Customize Your Own Massage (Tech Neck, Happy Feet, or Intuitive Head)",
+                  name: "Hands Warmth Therapy",
                   description:
-                    "Choose any combination of sofa massages: Tech Neck Relief, Happy Feet Massage, or Intuitive Head Pamper.",
-                  category: "Massage",
+                    "Soothing hand, neck, and shoulder bodywork with warm stones to ease grip fatigue, tension, and everyday stress.",
+                  category: "Sofa Massages",
                 },
                 offers: [
                   {
                     "@type": "Offer",
-                    name: "30 minutes (single treatment)",
-                    price: "170000",
-                    priceCurrency: "IDR",
-                  },
-                  {
-                    "@type": "Offer",
                     name: "60 minutes",
-                    price: "300000",
+                    price: "350000",
                     priceCurrency: "IDR",
                   },
                   {
                     "@type": "Offer",
                     name: "90 minutes",
-                    price: "430000",
+                    price: "490000",
                     priceCurrency: "IDR",
                   },
                 ],
               },
-              // FACIAL MASSAGE
+              // FACIAL MASSAGES
               {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "RĒ Signature Sculpting Facial",
+                  name: "Re Signature Sculpting Facial",
                   description:
-                    "Customized facial designed to tone, sculpt, and lift using focused facial massage techniques tailored to your skin type.",
-                  category: "Facial",
+                    "Customized facial using focused sculpting massage to lift, define, and brighten using Sensatia Botanicals skincare (Hydrating, Calm, or Brighten).",
+                  category: "Facial Massages",
                 },
                 offers: [
                   {
@@ -324,8 +313,8 @@ export default function StructuredData({ type }) {
                   "@type": "Service",
                   name: "Age Reversal Facial",
                   description:
-                    "Comprehensive anti-aging facial massage treating décolleté, neck, and face combined with photo dynamic light therapy.",
-                  category: "Facial",
+                    "Targeted anti-aging facial massage for the face, neck, and décolleté paired with LED Light Therapy to boost firmness and elasticity.",
+                  category: "Facial Massages",
                 },
                 offers: [
                   {
@@ -340,28 +329,10 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Sun S.O.S Facial",
+                  name: "Gua Sha & Accupressure Facial",
                   description:
-                    "Cooling facial with real Aloe Vera and ice globe rollers to calm redness, restore hydration, and relieve UV heat discomfort.",
-                  category: "Facial",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "30 minutes",
-                    price: "400000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Guasha & Accupressure Facial",
-                  description:
-                    "Holistic facial using traditional gua sha and acupressure techniques to tone the face and enhance lymphatic drainage.",
-                  category: "Facial",
+                    "Traditional Gua Sha and acupressure techniques to release jaw tension, boost lymphatic drainage, de-puff, and restore natural radiance.",
+                  category: "Facial Massages",
                 },
                 offers: [
                   {
@@ -376,21 +347,21 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Eye Contour & Lift Facial",
+                  name: "Sun S.O.S Facial",
                   description:
-                    "Targeted eye-area massage with collagen gold eye mask to lift sagging skin, soften fine lines, and minimize eye bags.",
-                  category: "Facial",
+                    "Instant cooling recovery for sun-kissed skin using real Aloe Vera and ice globe rollers to calm redness and lock back hydration.",
+                  category: "Facial Massages",
                 },
                 offers: [
                   {
                     "@type": "Offer",
-                    name: "60 minutes",
-                    price: "550000",
+                    name: "30 minutes",
+                    price: "400000",
                     priceCurrency: "IDR",
                   },
                 ],
               },
-              // HAIR TREATMENT
+              // HAIR TREATMENTS
               {
                 "@type": "Offer",
                 itemOffered: {
@@ -398,7 +369,7 @@ export default function StructuredData({ type }) {
                   name: "Scalp Purity Ritual",
                   description:
                     "Purifying scalp scrub and cooling hair mask wrapped in a warm towel, paired with a warm stone hand, neck, and shoulder massage.",
-                  category: "Hair Care",
+                  category: "Hair Treatments",
                 },
                 offers: [
                   {
@@ -415,14 +386,14 @@ export default function StructuredData({ type }) {
                   "@type": "Service",
                   name: "Heritage Hair Care",
                   description:
-                    "Traditional hair shampooing, scalp massage with intensive hair cream, hair tonic, and hand, neck, and shoulder massage.",
-                  category: "Hair Care",
+                    "Traditional Balinese Creambath including a wash, nourishing Makarizo hair-mask ritual, and relaxing scalp massage.",
+                  category: "Hair Treatments",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "60 minutes",
-                    price: "480000",
+                    price: "500000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -433,106 +404,33 @@ export default function StructuredData({ type }) {
                   "@type": "Service",
                   name: "Keratin Hair Renewal",
                   description:
-                    "Transformative keratin mask that seals the cuticle to smooth frizz, enhance elasticity, and add resilience.",
-                  category: "Hair Care",
+                    "Restores lost keratin and seals the hair cuticle using Inaura products to tame frizz, boost elasticity, and add volume.",
+                  category: "Hair Treatments",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "60 minutes",
-                    price: "480000",
+                    price: "500000",
                     priceCurrency: "IDR",
                   },
                 ],
               },
-              // BODY SCRUB & MASK
+              // NAIL CARE
               {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Bali Coffee Body Scrub",
+                  name: "Hands Care",
                   description:
-                    "Exfoliating body scrub made from Kintamani coffee beans followed by a cooling yogurt mask and shower.",
-                  category: "Body Scrub",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "45 minutes",
-                    price: "400000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Lulur Body Scrub",
-                  description:
-                    "Traditional Indonesian herbal scrub with turmeric, sandalwood, and rice powder followed by a cooling yogurt mask.",
-                  category: "Body Scrub",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "45 minutes",
-                    price: "400000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Coco & Vanilla Body Scrub",
-                  description:
-                    "Nourishing coconut and sweet vanilla exfoliating scrub followed by a cooling yogurt mask.",
-                  category: "Body Scrub",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "45 minutes",
-                    price: "400000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Aloe Vera Body Mask",
-                  description:
-                    "Natural sunburn soother to calm irritated, discolored, or sun-damaged skin and prevent dryness.",
-                  category: "Body Scrub",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "30 minutes",
-                    price: "300000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              // HAND & FOOT CARE
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Hand Care",
-                  description:
-                    "Nail care, hand massage, hand exfoliation, milk hand soak, and moisturizer.",
-                  category: "Hand & Foot Care",
+                    "Nail cleaning, trimming, basic shaping, hand massage & exfoliation, milk soak, and moisturizer.",
+                  category: "Nail Care",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "60 minutes",
-                    price: "370000",
+                    price: "390000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -541,16 +439,16 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Foot Care",
+                  name: "Feet Care",
                   description:
-                    "Nail care, callus removal, feet massage, feet exfoliation, milk foot soak, and moisturizer.",
-                  category: "Hand & Foot Care",
+                    "Nail cleaning, trimming, basic shaping, callus cleaning, foot massage & exfoliation, milk soak, and moisturizer.",
+                  category: "Nail Care",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "75 minutes",
-                    price: "420000",
+                    price: "450000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -561,26 +459,8 @@ export default function StructuredData({ type }) {
                   "@type": "Service",
                   name: "Sport Manicure",
                   description:
-                    "Nail trimming, basic shaping, and cuticle care.",
-                  category: "Hand & Foot Care",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "45 minutes",
-                    price: "270000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Sport Pedicure",
-                  description:
-                    "Nail trimming, basic shaping, cuticle care, and callus removal.",
-                  category: "Hand & Foot Care",
+                    "Quick fix nail trimming, basic shaping, and cuticle care.",
+                  category: "Nail Care",
                 },
                 offers: [
                   {
@@ -591,46 +471,191 @@ export default function StructuredData({ type }) {
                   },
                 ],
               },
-              // RITUAL
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Sport Pedicure",
+                  description:
+                    "Quick fix nail trimming, basic shaping, and callus removal.",
+                  category: "Nail Care",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "45 minutes",
+                    price: "310000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              // BODY SCRUBS & MASKS
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Traditional Lulur Scrub",
+                  description:
+                    "Javanese-inspired exfoliating ritual blending turmeric, sandalwood, and fine rice powder followed by a cooling yogurt mask and shower.",
+                  category: "Body Scrubs & Masks",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "45 minutes",
+                    price: "450000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Bali Coffee Scrub",
+                  description:
+                    "Exfoliating scrub made with fresh local Bali coffee beans followed by a cooling yogurt mask and shower.",
+                  category: "Body Scrubs & Masks",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "45 minutes",
+                    price: "450000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Coconut & Vanilla Scrub",
+                  description:
+                    "Rich, moisturizing scrub with warm coconut and vanilla notes followed by a cooling yogurt mask and shower.",
+                  category: "Body Scrubs & Masks",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "45 minutes",
+                    price: "450000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Organic Aloe Body Mask",
+                  description:
+                    "Post-beach recovery using organic aloe vera to calm redness, cool UV-stressed skin, and restore deep hydration.",
+                  category: "Body Scrubs & Masks",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "30 minutes",
+                    price: "350000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              // SPA RITUALS
               {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
                   name: "Body Revive Ritual",
                   description:
-                    "60 minutes Balinese Massage combined with 45 minutes Body Scrub of your choice.",
-                  category: "Ritual",
+                    "60 mins Balinese Massage + 45 mins body scrub of your choice (upgradeable to 90 mins or Deep Tissue Massage).",
+                  category: "Spa Rituals",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "105 minutes",
-                    price: "680000",
+                    price: "750000",
                     priceCurrency: "IDR",
                   },
                 ],
               },
-              // KIDDIE
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Sunkissed Bliss Ritual",
+                  description:
+                    "60 mins Aromasense Massage + 30 mins Aloe body mask + 30 mins Sun SOS Facial.",
+                  category: "Spa Rituals",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "150 minutes",
+                    price: "1300000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Summer Glow Ritual",
+                  description:
+                    "60 mins Re Signature Sculpting Facial + 45 mins body scrub of your choice.",
+                  category: "Spa Rituals",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "105 minutes",
+                    price: "1000000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              {
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: "Totally Pampered Ritual",
+                  description:
+                    "60 mins Hands Care + 75 mins Feet Care + 15 mins Intuitive Head Massage.",
+                  category: "Spa Rituals",
+                },
+                offers: [
+                  {
+                    "@type": "Offer",
+                    name: "150 minutes",
+                    price: "850000",
+                    priceCurrency: "IDR",
+                  },
+                ],
+              },
+              // KIDDIE TREATMENTS
               {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
                   name: "Kiddie Body Massage",
                   description:
-                    "Immune-boosting gentle massage for kids aged 2–10 years old.",
-                  category: "Kiddie",
+                    "Gentle pressure and age-appropriate body massage for kids aged 2–8 years old.",
+                  category: "Kiddie Treatments",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "60 minutes",
-                    price: "310000",
+                    price: "330000",
                     priceCurrency: "IDR",
                   },
                   {
                     "@type": "Offer",
                     name: "90 minutes",
-                    price: "430000",
+                    price: "450000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -641,20 +666,20 @@ export default function StructuredData({ type }) {
                   "@type": "Service",
                   name: "Kiddie Foot Massage",
                   description:
-                    "Relaxing foot massage for kids aged 2–10 years old.",
-                  category: "Kiddie",
+                    "Gentle foot massage for kids aged 2–8 years old.",
+                  category: "Kiddie Treatments",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "30 minutes",
-                    price: "160000",
+                    price: "170000",
                     priceCurrency: "IDR",
                   },
                   {
                     "@type": "Offer",
                     name: "60 minutes",
-                    price: "280000",
+                    price: "290000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -663,15 +688,16 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Kiddie Mini Manicure",
-                  description: "Nails trimming and nail polish for kids.",
-                  category: "Kiddie",
+                  name: "Kiddie Mini Manicure (include polish)",
+                  description:
+                    "Mini manicure with polish for kids aged 2–8 years old.",
+                  category: "Kiddie Treatments",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "45 minutes",
-                    price: "220000",
+                    price: "230000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -680,15 +706,16 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Kiddie Mini Pedicure",
-                  description: "Toenails trimming and nail polish for kids.",
-                  category: "Kiddie",
+                  name: "Kiddie Mini Pedicure (include polish)",
+                  description:
+                    "Mini pedicure with polish for kids aged 2–8 years old.",
+                  category: "Kiddie Treatments",
                 },
                 offers: [
                   {
                     "@type": "Offer",
                     name: "45 minutes",
-                    price: "220000",
+                    price: "250000",
                     priceCurrency: "IDR",
                   },
                 ],
@@ -697,26 +724,10 @@ export default function StructuredData({ type }) {
                 "@type": "Offer",
                 itemOffered: {
                   "@type": "Service",
-                  name: "Kiddie Mini Polish",
-                  description: "Kids nail polish application.",
-                  category: "Kiddie",
-                },
-                offers: [
-                  {
-                    "@type": "Offer",
-                    name: "30 minutes",
-                    price: "150000",
-                    priceCurrency: "IDR",
-                  },
-                ],
-              },
-              {
-                "@type": "Offer",
-                itemOffered: {
-                  "@type": "Service",
-                  name: "Kiddie Mini Trimming",
-                  description: "Kids nail trimming service.",
-                  category: "Kiddie",
+                  name: "Kiddie Nail Trimming",
+                  description:
+                    "Gentle nail trimming for kids aged 2–8 years old.",
+                  category: "Kiddie Treatments",
                 },
                 offers: [
                   {
@@ -731,7 +742,7 @@ export default function StructuredData({ type }) {
           },
           aggregateRating: {
             "@type": "AggregateRating",
-            ratingValue: "4.5",
+            ratingValue: "4.8",
             reviewCount: "727",
           },
         };
@@ -873,7 +884,7 @@ export default function StructuredData({ type }) {
               name: "Can I bring my kids to the spa?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Yes! Having a fun spa day with kids can be a bonding experience. We love to welcome you and your kids to our spa. We offer spa treatments for kids to also enjoy with their parents. Kids from age 3+ can come and have treatments at our spa and an adult must be present in the room whilst the treatments are performed.",
+                text: "Yes! Having a fun spa day with kids can be a bonding experience. We love to welcome you and your kids to our spa. We offer spa treatments for kids aged 2–8 years old (parental consent is required for guests under 16, and a parent or guardian must remain present during the treatment).",
               },
             },
             {
