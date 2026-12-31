@@ -51,9 +51,9 @@ export default function Home() {
   return (
     <>
       <SEOHead
-        title="Re Massage Studio - Rejuvenation in Tranquility"
-        description="Experience authentic Balinese spa treatments in Seminyak, Bali. Re Massage Studio offers traditional and contemporary treatments for ultimate relaxation and rejuvenation."
-        keywords="spa bali, massage seminyak, balinese massage, spa treatment bali, massage studio, relaxation bali, wellness spa, traditional massage, spa seminyak"
+        title="Best Balinese Massage & Spa in Seminyak | Re Massage Studio"
+        description="Authentic Balinese & Deep Tissue massage at Jl. Petitenget 88D, Seminyak. Open daily 10 AM – 11 PM with free parking and VIP couple rooms. Treatments from IDR 350K."
+        keywords="best massage in seminyak, balinese massage seminyak, spa petitenget, deep tissue massage bali, day spa near me, late night massage seminyak"
         ogTitle="Re Massage Studio - Authentic Balinese Spa in Seminyak"
         ogDescription="Discover authentic Balinese spa treatments in the heart of Seminyak. Experience traditional and contemporary treatments for ultimate relaxation and rejuvenation."
         ogImage="https://res.cloudinary.com/dnnrll6sl/image/upload/v1771991780/Re%20Day%20Spa%20Website/back-massage_zaazym.jpg"
@@ -131,9 +131,11 @@ export default function Home() {
             </div>
 
             <div className="hero-desc">
-              <h1 className="title-hero mb24">Rejuvenation in Tranquility</h1>
+              <h1 className="title-hero mb24">
+                Authentic Balinese Massage & Spa in Seminyak
+              </h1>
               <div className="re-desc mb24">
-                LOCALLY SOURCED - CRAFTED FOR YOU
+                OPEN DAILY 10 AM – 11 PM • FROM IDR 350K
               </div>
               <Link href="treatment-menu">
                 <a className="btn btn-white mx-2">SEE TREATMENT MENU</a>
@@ -147,8 +149,8 @@ export default function Home() {
             <div className="row align-items-center justify-content-between">
               <div className="col-xl-8 col-sm-8 col-md-8">
                 <h2 className="about-title mb30">
-                  Located in Seminyak, Re Massage Studio is established to
-                  nurture comfort in the middle of our hectic lives.
+                  A Quiet Sanctuary on Jalan Petitenget for Authentic Balinese
+                  Massage & Holistic Care.
                 </h2>
                 <p>
                   Re Massage Studio is a calm space created for you to pause.
@@ -276,11 +278,11 @@ export default function Home() {
                   </p>
                   <h3 className="ttl-treatment mb30">TREATMENTS</h3>
                   <p className="mb30">
-                    At Re Massage Studio, enjoy a wide range of treatment
-                    selections from head to toe! Soothing body massages,
-                    luxurious hair nourishment, tailored facial massages for
-                    each skin type, or nail care. Unwind, rejuvenate, and pamper
-                    yourself with us.
+                    Explore our 2027 treatment menu starting from IDR 350K
+                    (inclusive of tax)—featuring Traditional Balinese Massage,
+                    Deep Tissue, Hot Stone, Sofa Reflexology, Sensatia
+                    Botanicals Facials, Hair Spa, Nail Care, and Curated Spa
+                    Rituals.
                   </p>
                   <Link href="treatment-menu">
                     <a className="btn btn-green mb50">SEE TREATMENT MENU</a>
