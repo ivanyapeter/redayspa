@@ -12,10 +12,10 @@ export default function Home() {
     <>
       <SEOHead
         title="Treatment Menu - Re Massage Studio - Rejuvenation in Tranquility"
-        description="Explore our comprehensive spa treatment menu featuring traditional Balinese massages, facials, body scrubs, and more. Book your rejuvenating experience at Re Massage Studio in Seminyak."
-        keywords="spa treatments bali, massage menu, balinese massage, facial treatment, body scrub, spa packages, wellness treatments, massage seminyak, spa services bali"
-        ogTitle="Spa Treatment Menu - Re Massage Studio Bali"
-        ogDescription="Discover our range of authentic Balinese spa treatments. From traditional massages to luxurious facials and body scrubs, find your perfect wellness experience."
+        description="Explore our 2027 spa treatment menu in Petitenget, Seminyak. Featuring Balinese massages, deep tissue, sofa massages, Sensatia facials, hair spa, nail care, body scrubs, and curated spa rituals."
+        keywords="spa treatments bali, massage menu 2027, balinese massage seminyak, deep tissue massage, facial treatment, body scrub, spa rituals, nail care seminyak, kids spa bali"
+        ogTitle="Spa Treatment Menu - Re Massage Studio Seminyak"
+        ogDescription="Discover our 2027 range of authentic Balinese spa treatments in Petitenget, Seminyak. Transparent pricing inclusive of government tax."
         ogImage="https://res.cloudinary.com/dsq21hpwn/image/upload/v1672385242/Re%20Day%20Spa/inner-hero_fpwat5.jpg"
         ogUrl="https://remassagestudio.com/treatment-menu"
         canonicalUrl="https://remassagestudio.com/treatment-menu"
@@ -78,7 +78,7 @@ export default function Home() {
                       data-bs-toggle="pill"
                       data-bs-target="#pills-massage"
                     >
-                      <img src="img/massage.svg" />
+                      <img src="img/massage.svg" alt="Body & Sofa Massages" />
                       <span className="treatment-category-text">
                         BODY
                         <br />
@@ -93,7 +93,7 @@ export default function Home() {
                       data-bs-toggle="pill"
                       data-bs-target="#pills-facial"
                     >
-                      <img src="img/facial.svg" />
+                      <img src="img/facial.svg" alt="Facial Massages" />
                       <span className="treatment-category-text">
                         FACIAL
                         <br />
@@ -108,7 +108,7 @@ export default function Home() {
                       data-bs-toggle="pill"
                       data-bs-target="#pills-hair"
                     >
-                      <img src="img/hair.svg" />
+                      <img src="img/hair.svg" alt="Hair Treatments" />
                       <span className="treatment-category-text">HAIR</span>
                     </button>
                   </li>
@@ -119,7 +119,7 @@ export default function Home() {
                       data-bs-toggle="pill"
                       data-bs-target="#pills-scrub"
                     >
-                      <img src="img/scrub.svg" />
+                      <img src="img/scrub.svg" alt="Scrub & Mask" />
                       <span className="treatment-category-text">
                         SCRUB &
                         <br />
@@ -134,11 +134,11 @@ export default function Home() {
                       data-bs-toggle="pill"
                       data-bs-target="#pills-hand"
                     >
-                      <img src="img/nail.svg" />
+                      <img src="img/nail.svg" alt="Nail Care" />
                       <span className="treatment-category-text">
-                        HAND &
+                        NAIL
                         <br />
-                        FOOT
+                        CARE
                       </span>
                     </button>
                   </li>
@@ -149,7 +149,7 @@ export default function Home() {
                       data-bs-toggle="pill"
                       data-bs-target="#pills-ritual"
                     >
-                      <img src="img/ritual.svg" />
+                      <img src="img/ritual.svg" alt="Spa Rituals" />
                       <span className="treatment-category-text">RITUAL</span>
                     </button>
                   </li>
@@ -160,7 +160,7 @@ export default function Home() {
                       data-bs-toggle="pill"
                       data-bs-target="#pills-kiddie"
                     >
-                      <img src="img/kiddie.svg" />
+                      <img src="img/kiddie.svg" alt="Kids Treatments" />
                       <span className="treatment-category-text">KIDDIE</span>
                     </button>
                   </li>
@@ -199,331 +199,356 @@ export default function Home() {
 
               <div className="col-lg-12">
                 <div className="tab-content" id="pills-tabContent">
+                  {/* TAB 1: BED MASSAGES & SOFA MASSAGES */}
                   <div className="tab-pane fade show active" id="pills-massage">
                     <div className="row">
                       <div className="col-sm-12">
                         <h2 className="treatment-heading mb24">
-                          REWELLNESS MASSAGE
+                          BED MASSAGES — OUR SIGNATURE EXPERIENCE
                         </h2>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">BALINESE MASSAGE</p>
+                        <p className="sm-heading mb-1">GENTLE RELAXATION</p>
+                        <p className="ft-12 italic green mb-2">Soft Pressure</p>
                         <p>
-                          Our take on traditional Balinese techniques applies
-                          combination of acupressure, kneading and invigorating
-                          hand movements using our unique blended oil to
-                          stimulate blood circulation, increase flexibility and
-                          ultimately relax your entire body.
+                          Our aromatherapy relaxation massage, designed to quiet
+                          the mind and soothe the body through gentle, flowing
+                          strokes with aromatic oil. Perfect for unwinding,
+                          releasing everyday stress, and restoring a sense of
+                          calm and well-being.
                         </p>
                         <p className="font-medium green">
-                          60 / 90 / 120 min
+                          60 / 90 / 120 mins
                           <br />
-                          330 / 470 / 600 IDR
+                          350 / 490 / 630 IDR
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">RĒ SIGNATURE MASSAGE</p>
-                        <p>
-                          Designed to quiet the mind and relax the body, this
-                          gentle massage utilizes warm, aromatic oil and flowing
-                          strokes to promote deep relaxation. A warm beads
-                          compress and eye steam mask helps guide the body into
-                          a state of calm, ideal for better sleep.
+                        <p className="sm-heading mb-1">
+                          BALANCED TRADITIONAL MASSAGE
                         </p>
-                        <p className="ft-12 lh-base">
-                          <strong>Massage oil options:</strong>
-                          <br />
-                          Energize / Detox / Wellbeing / Tranquility
+                        <p className="ft-12 italic green mb-2">
+                          Medium Pressure
+                        </p>
+                        <p>
+                          Inspired by traditional Balinese massage techniques,
+                          this treatment combines acupressure, kneading, and
+                          rhythmic hand movements to ease muscle tension and
+                          improve circulation. With balanced, medium pressure,
+                          this massage helps restore flexibility, release
+                          everyday stiffness, and leave your body feeling
+                          refreshed and deeply relaxed.
                         </p>
                         <p className="font-medium green">
-                          90 / 120 min
+                          60 / 90 / 120 mins
                           <br />
-                          530 / 680 IDR
+                          350 / 490 / 630 IDR
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">DEEP TISSUE RUBDOWN</p>
+                        <p className="sm-heading mb-1">DEEPLY RESTORATIVE</p>
+                        <p className="ft-12 italic green mb-2">
+                          Strong Pressure
+                        </p>
                         <p>
-                          A massage session is designed to restore the deep
-                          muscle layers and connective tissue to release
-                          tension, reduce stress and re-align the body as a
-                          whole. Gentle stretching also be incorporated into the
-                          massage to help loosen tight muscles and improve
-                          flexibility.
+                          Designed for those who prefer a firmer, more intensive
+                          massage, this treatment works on deeper muscle layers
+                          to release persistent tension and tightness. Combining
+                          focused pressure, targeted deep tissue techniques, and
+                          gentle assisted stretching, ideal for gym recovery,
+                          post-surf, or desk posture.
                         </p>
                         <p className="font-medium green">
-                          60 / 90 / 120 min
+                          60 / 90 / 120 mins
                           <br />
-                          370 / 530 / 680 IDR
+                          390 / 550 / 700 IDR
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">DRY MASSAGE</p>
+                        <p className="sm-heading mb-1">FOUR HANDS MASSAGE</p>
+                        <p className="ft-12 italic green mb-2">
+                          Medium Pressure • Two Therapists
+                        </p>
                         <p>
-                          Oil-free massage with finger pressure technique to
-                          massage the body at specific points to focus on the
-                          meridian lines or nerve flow from head to toe.
+                          The art of synchronized relaxation, two therapists,
+                          four hands moving in synchronized Balinese rhythm for
+                          twice the release and deep, effortless relaxation.
                         </p>
                         <p className="font-medium green">
-                          60 / 90 min
+                          90 / 120 mins
                           <br />
-                          370 / 530 IDR
+                          850 / 1000 IDR
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">GENTLE MATERNITY MASSAGE</p>
+                        <p className="sm-heading mb-1">HOT STONE MASSAGE</p>
+                        <p className="ft-12 italic green mb-2">
+                          Medium Pressure • Heated Stones
+                        </p>
                         <p>
-                          A gentle side-lying massage for moms-to-be after the
-                          first trimester, easing swelling, nausea, and muscle
-                          tension with pregnancy-safe aromatic oils.
+                          Traditional Balinese massage enhanced with warm
+                          volcanic stones from Mt. Batur to melt away stubborn
+                          tension along key energy points.
                         </p>
                         <p className="font-medium green">
-                          60 / 90 min
+                          90 / 120 mins
                           <br />
-                          350 / 500 IDR
+                          600 / 730 IDR
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">WARM STONE MASSAGE</p>
+                        <p className="sm-heading mb-1">DRY MASSAGE</p>
+                        <p className="ft-12 italic green mb-2">
+                          Focused Pressure • Oil-Free
+                        </p>
                         <p>
-                          Warm volcanic stone from Mt. Batur in Kitamani, placed
-                          at body relaxation points. This accompanied by gentle
-                          to firm massage using the stones to reach deeper
-                          muscle layers. Experience relieve of stress, eases
-                          muscle tension and increase in blood circulation.
+                          Targeted finger-pressure work along meridian lines to
+                          release blockages, improve nerve flow, and rebalance
+                          your body from head to toe—no oil needed.
                         </p>
                         <p className="font-medium green">
-                          90 / 120 min
+                          60 / 90 mins
                           <br />
-                          570 / 720 IDR
+                          390 / 550 IDR
                         </p>
                       </div>
-                      <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">FOUR HANDS MASSAGE</p>
-                        <p>
-                          A perfectly choreographed Balinese massage technique
-                          performed by two therapists at the same time, and in
-                          perfect harmony creating a unique and unforgettable
-                          massage therapy for you.
-                        </p>
-                        <p className="font-medium green">
-                          90 / 120 min
-                          <br />
-                          800 / 990 IDR
-                        </p>
+
+                      <div className="col-sm-12 mt-4">
+                        <h2 className="treatment-heading mb24">
+                          SOFA MASSAGES
+                        </h2>
                       </div>
-                      <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">LOMI LOMI MASSAGE</p>
-                        <p>
-                          A flowing, rhythmic massage like a wave, using long,
-                          continuous strokes to release deep-seated tension and
-                          encourage full-body relaxation.
-                        </p>
-                        <p className="font-medium green">
-                          90 / 120 min
-                          <br />
-                          600 / 720 IDR
-                        </p>
-                      </div>
-                      <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">FEET WARMTH THERAPY</p>
-                        <p>
-                          A revitalizing combination of our signature foot
-                          massage & soothing warm stones. Enhances circulation,
-                          and relieves soreness. So good!
-                        </p>
-                        <p className="font-medium green">
-                          60 / 90 min
-                          <br />
-                          330 / 470 IDR
-                        </p>
-                      </div>
+
                       <div className="col-sm-8 mb30 p20 mt-0 r-5 mx-auto text-center bg-main">
                         <p className="sm-heading text-white">
                           CUSTOMIZE YOUR OWN MASSAGE
                         </p>
-
-                        <p>
+                        <p className="text-white">
                           Choose any combination of our sofa massages — Tech
                           Neck Relief, Happy Feet Massage, or Intuitive Head
                           Massage — and create your perfect session.
                         </p>
 
-                        <p className="font-bold text-white">TECH NECK RELIEF</p>
-                        <p>
-                          Relieves stiffness in the neck and shoulders caused by
-                          long flights or hours at the computer, this targeted
-                          massage also includes a soothing hand massage to
-                          release built-up tension and restore comfort.
+                        <p className="font-bold text-white mb-1">
+                          TECH NECK RELIEF
                         </p>
-                        <p className="font-bold text-white">
+                        <p className="text-white">
+                          Releases stiffness from neck and shoulder area from
+                          flights, laptops, and scrolling, finished with a
+                          soothing hand massage to reset upper-body tension.
+                        </p>
+
+                        <p className="font-bold text-white mb-1">
                           HAPPY FEET MASSAGE
                         </p>
-                        <p>
-                          Ease foot fatigue with a combination of soothing
-                          strokes and reflexology, which enhances circulation
-                          and restores comfort from calf to toe.
+                        <p className="text-white">
+                          For your lower legs to toes. A targeted reflexology
+                          and rhythmic calf work to drain heaviness and restore
+                          comfort after walking, training, or long days.
                         </p>
-                        <p className="font-bold text-white">
-                          INTUITIVE HEAD PAMPER
+
+                        <p className="font-bold text-white mb-1">
+                          INTUITIVE HEAD MASSAGE
                         </p>
-                        <p>
-                          A soothing dry head massage targeting vital energy
-                          points to ease tension and boost circulation. Perfect
-                          for relieving headaches and hangovers.
+                        <p className="text-white">
+                          A soothing (dry) head massage with focused pressure
+                          across scalp and temple points to ease tension and
+                          boost circulation. Perfect for relieving headaches and
+                          hangovers.
                         </p>
-                        <p className="font-medium text-white">
-                          30 min / 170 IDR **single treatment only, cannot be
-                          split
+
+                        <p className="font-medium text-white mb-0">
+                          30 mins* — IDR 180 *(single treatment only, cannot be
+                          split)
                           <br />
-                          60 min / 300 IDR
+                          60 mins — IDR 310
                           <br />
-                          90 min / 430 IDR
+                          90 mins — IDR 450
+                          <br />
+                          120 mins — IDR 600
                         </p>
                       </div>
+
+                      <div className="col-sm-12 text-center mt-2 mb-3">
+                        <p className="sm-heading mb-1">MOMENT OF WARMTH</p>
+                        <p className="col-md-7 mx-auto mb-4">
+                          Ordinary foot or hand &amp; shoulder massages are easy
+                          to find, so why not experience something a little more
+                          special? Discover our unique sofa massage treatments
+                          combining soothing techniques with heated volcanic
+                          stones.
+                        </p>
+                      </div>
+
+                      <div className="col-sm-6 mb30 mt-0 text-center">
+                        <p className="font-bold green">FEET WARMTH THERAPY</p>
+                        <p>
+                          Our foot and calf massage paired with warm volcanic
+                          stones to melt deep soreness and boost circulation.
+                        </p>
+                        <p className="font-medium green">
+                          60 / 90 mins
+                          <br />
+                          350 / 490 IDR
+                        </p>
+                      </div>
+
+                      <div className="col-sm-6 mb30 mt-0 text-center">
+                        <p className="font-bold green">HANDS WARMTH THERAPY</p>
+                        <p>
+                          Soothing hand, neck, and shoulder bodywork with warm
+                          stones to ease grip fatigue, tension, and everyday
+                          stress.
+                        </p>
+                        <p className="font-medium green">
+                          60 / 90 mins
+                          <br />
+                          350 / 490 IDR
+                        </p>
+                      </div>
+
                       <div className="col-sm-12 small italic text-center">
                         <p className="green mb-0">
                           All prices are in thousands of Rupiah and are
-                          inclusive of 15% Government Tax
+                          inclusive of Government Tax
                         </p>
                       </div>
                     </div>
                   </div>
-
+                  {/* TAB 2: FACIAL MASSAGE */}
                   <div className="tab-pane fade" id="pills-facial">
                     <div className="row">
                       <div className="col-sm-12">
                         <h2 className="treatment-heading mb24">
-                          REJUVENATE FACIAL
+                          FACIAL MASSAGE
                         </h2>
                       </div>
-                      <div className="col-md-7 mb30 mt-0 mx-auto text-center">
-                        <p>
-                          We use European facial massage techniques — a{" "}
-                          {`“workout for the face“`} that gently activates
-                          deeper muscles, supports lymphatic flow, and helps
-                          lift, tone, and sculpt for a naturally refreshed and
-                          defined appearance.
-                        </p>
-                      </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">
-                          RĒ SIGNATURE SCULPTING FACIAL
+                        <p className="sm-heading mb-1">
+                          RE SIGNATURE SCULPTING FACIAL
+                        </p>
+                        <p className="ft-12 italic green mb-2">
+                          Lift, Tone, &amp; Custom Glow • Using Sensatia
+                          Botanicals
                         </p>
                         <p>
-                          A customized facial designed to tone, sculpt, and lift
-                          using focused facial massage techniques that support
-                          firmer, more defined skin. Combined with targeted
-                          skincare tailored to your skin{`'`}s needs, this
-                          treatment helps restore radiance, improve elasticity,
-                          and leave the complexion refreshed and visibly
-                          revitalized.
+                          A customized facial using focused sculpting massage to
+                          lift, define, and brighten—includes cleansing,
+                          exfoliation, warm steam, and targeted skincare. Choose
+                          your focus:
                         </p>
                         <p className="ft-12 lh-base">
-                          <strong>Based on your skin type:</strong>
+                          <strong>Hydrating:</strong> Quench dry, thirsty skin
                           <br />
-                          Rehydrating: Quench dry, thirsty skin
+                          <strong>Calm:</strong> Soothes sensitive, reactive
+                          skin
                           <br />
-                          Recalming: Calm and nurture sensitive skin
-                          <br />
-                          Regenerating: Brighten dull skin and reduce sunspots
+                          <strong>Brighten:</strong> Revives dull skin &amp;
+                          sunspots
                         </p>
                         <p className="font-medium green">
-                          60 min
+                          60 mins
                           <br />
-                          650 IDR
+                          IDR 650
                         </p>
                       </div>
-                      <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">AGE REVERSAL FACIAL</p>
-                        <p>
-                          A comprehensive anti-aging facial massage technique
-                          treating the décolleté, neck, and face, combined with
-                          photo dynamic light therapy to support firmer, more
-                          youthful skin.
-                        </p>
 
-                        <p className="font-medium green">
-                          90 min
-                          <br />
-                          950 IDR
-                        </p>
-                      </div>
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">SUN S.O.S FACIAL</p>
-                        <p>
-                          Soothe sun-kissed face with this cooling facial. With
-                          real Aloe Vera and ice globe rollers, calm redness,
-                          restores hydration, & relieves UV-induced heat
-                          discomfort.
-                        </p>
-                        <p className="font-medium green">
-                          30 min
-                          <br />
-                          400 IDR
-                        </p>
-                      </div>
-                      <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">
-                          GUASHA & ACCUPRESSURE FACIAL
+                        <p className="sm-heading mb-1">AGE REVERSAL FACIAL</p>
+                        <p className="ft-12 italic green mb-2">
+                          Face, Neck &amp; Décolleté • Anti-Aging
                         </p>
                         <p>
-                          A holistic facial using traditional gua sha and
-                          acupressure techniques to tone the face. This
-                          treatment promotes circulation, relieves tension,
-                          enhances lymphatic drainage, and restores a natural
-                          glow, leaving your skin refreshed, firm, and radiant.
+                          Targeted anti-aging facial massage for the face, neck,
+                          and décolleté paired with LED Light Therapy to boost
+                          firmness, elasticity, and a youthful glow.
                         </p>
                         <p className="font-medium green">
-                          45 min
+                          90 mins
                           <br />
-                          500 IDR
+                          IDR 950
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">EYE CONTOUR & LIFT FACIAL</p>
+                        <p className="sm-heading mb-1">
+                          GUA SHA &amp; ACCUPRESSURE FACIAL
+                        </p>
+                        <p className="ft-12 italic green mb-2">
+                          Holistic • De-Puff &amp; Glow
+                        </p>
                         <p>
-                          Targeted eye-area massage to lift and firm sagging
-                          skin and soften fine lines. Include application of
-                          collagen gold eye mask to refresh tired eyes and help
-                          minimize eye bags.
+                          Traditional Gua Sha and acupressure techniques to
+                          release jaw tension, boost lymphatic drainage,
+                          de-puff, and restore natural radiance.
                         </p>
                         <p className="font-medium green">
-                          60 min
+                          45 mins
                           <br />
-                          550 IDR
+                          IDR 500
                         </p>
                       </div>
+
+                      <div className="col-sm-6 mb30 mt-0 text-center">
+                        <p className="sm-heading mb-1">SUN S.O.S FACIAL</p>
+                        <p className="ft-12 italic green mb-2">
+                          After Sun • Cooling Facial
+                        </p>
+                        <p>
+                          Instant cooling recovery for sun-kissed skin using
+                          real Aloe Vera and ice globe rollers to calm redness,
+                          relieve heat, and lock back hydration.
+                        </p>
+                        <p className="font-medium green">
+                          30 mins
+                          <br />
+                          IDR 400
+                        </p>
+                      </div>
+
                       <div className="col-sm-12 small italic text-center">
                         <p className="green mb-0">
                           All prices are in thousands of Rupiah and are
-                          inclusive of 15% Government Tax
+                          inclusive of Government Tax
                         </p>
                       </div>
                     </div>
                   </div>
 
+                  {/* TAB 3: HAIR TREATMENTS */}
                   <div className="tab-pane fade" id="pills-hair">
                     <div className="row">
                       <div className="col-sm-12">
                         <h2 className="treatment-heading mb24">
-                          REPLENISH HAIR TREATMENT
+                          HAIR TREATMENTS
                         </h2>
                       </div>
                       <div className="col-md-7 mb30 mt-0 mx-auto text-center">
                         <p>
-                          Hair and scalp treatments using trusted Indonesian
-                          hair care brands, designed to address specific hair
-                          concerns. These treatments gentle and nourshing for
-                          hair affected by sun, salt, hard water and styling
-                          products. Treatment time may slightly vary based on
-                          hair length and thickness. Hair wash & drying is
-                          provided and{" "}
-                          <strong>doesn{`'`}t include blow dry styling</strong>
+                          <strong>
+                            Gentle Care for Hair Affected by Sun, Salt &amp;
+                            Hard Water
+                          </strong>
+                          <br />A concentrated hair and scalp treatment using a
+                          trusted Indonesian hair care brand known for its
+                          effectiveness. Ideal for dry or damaged hair, it
+                          leaves hair feeling smoother, stronger, and visibly
+                          healthier.
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">SCALP PURITY RITUAL</p>
+                        <p className="sm-heading mb-1">SCALP PURITY RITUAL</p>
+                        <p className="ft-12 italic green mb-2">
+                          Cleansing Hair Treatment • Using Inaura
+                        </p>
                         <p>
                           Treat your scalp and hair to the ultimate refresh with
                           the perfect mix of cooling and warming sensations. A
@@ -534,195 +559,193 @@ export default function Home() {
                           and quick-dry, leaving you refreshed and rejuvenated!
                         </p>
                         <p className="font-medium green">
-                          90 min
+                          90 mins
                           <br />
-                          650 IDR
+                          IDR 650
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">HERITAGE HAIR CARE</p>
+                        <p className="sm-heading mb-1">HERITAGE HAIR CARE</p>
+                        <p className="ft-12 italic green mb-2">
+                          Traditional Balinese Creambath • Using Makarizo
+                        </p>
                         <p>
-                          This famous traditional treatment includes hair
-                          shampooing, scalp massage with intensive hair
-                          treatment cream, and nourishing hair tonic. It also
-                          comes with a deeply relaxing hand, neck, and shoulder
-                          massage.
+                          Our traditional Balinese Creambath includes a wash and
+                          nourishing hair-mask ritual with a relaxing scalp
+                          massage. Choose your hair cream:
                         </p>
                         <p className="ft-12 lh-base">
-                          <strong>Cream options:</strong>
+                          <strong>Dark Chocolate:</strong> Deep moisture for dry
+                          hair
                           <br />
-                          Dark Chocolate: deep moisturizing / dry hair
+                          <strong>Strawberry Yogurt:</strong> Shine boost for
+                          dull hair
                           <br />
-                          Strawberry Yogurt: shine boosting / dull hair
+                          <strong>Mint Sorbet:</strong> Soothes itchy scalp and
+                          flakes
                           <br />
-                          Mint Sorbet: itchy scalp / dandruff
+                          <strong>Green Tea Butter:</strong> Repairs damaged
+                          hair
                           <br />
-                          Green Tea Butter: intensive repair / damaged hair
-                          <br />
-                          Vanilla Milk: nourishing / frizzy hair
+                          <strong>Vanilla Milk:</strong> Smooths frizzy hair
                         </p>
                         <p className="font-medium green">
-                          60 min
+                          60 mins
                           <br />
-                          480 IDR
+                          IDR 500
                         </p>
                       </div>
-                      <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">Keratin Hair Renewal</p>
+
+                      <div className="col-sm-6 mb30 mt-0 mx-auto text-center">
+                        <p className="sm-heading mb-1">KERATIN HAIR RENEWAL</p>
+                        <p className="ft-12 italic green mb-2">Using Inaura</p>
                         <p>
-                          Keratin, a natural protein in hair, provides strength
-                          and smoothness. This transformative mask restores lost
-                          keratin, sealing the cuticle to smooth frizz, enhance
-                          elasticity, and add resilience. Quench your hair{`'`}s
-                          thirst while keeping it light, voluminous, and full of
-                          body all day.
+                          Restores lost keratin and seals the hair cuticle to
+                          tame frizz, boost elasticity, and leave hair smooth,
+                          light, and full of volume.
                         </p>
                         <p className="font-medium green">
-                          60 min
+                          60 mins
                           <br />
-                          480 IDR
+                          IDR 500
                         </p>
                       </div>
+
                       <div className="col-sm-12 small italic text-center">
+                        <p className="mb-1">
+                          Treatment time may vary based on hair length and
+                          thickness. Hair drying is provided for comfort and
+                          convenience and{" "}
+                          <strong>does not include blow-dry styling</strong>.
+                        </p>
                         <p className="green mb-0">
                           All prices are in thousands of Rupiah and are
-                          inclusive of 15% Government Tax
+                          inclusive of Government Tax
                         </p>
                       </div>
                     </div>
                   </div>
 
+                  {/* TAB 4: BODY SCRUBS & MASKS */}
                   <div className="tab-pane fade" id="pills-scrub">
                     <div className="row">
                       <div className="col-sm-12">
                         <h2 className="treatment-heading mb24">
-                          REVIVE BODY SCRUB & MASK
+                          BODY SCRUBS &amp; MASKS
                         </h2>
                       </div>
                       <div className="col-md-7 mb30 mt-0 mx-auto text-center">
                         <p>
-                          Our body scrubs gently exfoliate, nourish, and refresh
-                          the skin. Please note that scrub treatments{" "}
-                          <strong>do not include massage</strong>. After each
-                          body scrub, the treatment is completed with a cooling
-                          yogurt mask to help seal in moisture and leave the
-                          skin soft and hydrated. Each session concludes with a
-                          shower, which is included within the treatment
-                          duration.
+                          Our body scrubs are designed to gently exfoliate,
+                          nourish, and refresh the skin. Please note that these
+                          treatments <strong>do not include massage</strong>.
+                          After each body scrub, the treatment is completed with
+                          a cooling yogurt mask to help seal in moisture and
+                          leave the skin soft and hydrated. Each session
+                          concludes with a shower, which is included within the
+                          treatment duration.
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">SCRUB</p>
-                        <p className="font-bold green">BALI COFFEE BODY</p>
-                        <p>
-                          Made from coffee beans grown at Kintamani, Bali, our
-                          coffee scrub is a great way to scrub away dead skin to
-                          reveal the new, healthy skin underneath. Also, this
-                          will reduce the visibility of cellulites and will
-                          leave you with smooth, glowing skin.
-                        </p>
-                        <p className="font-bold green">LULUR</p>
-                        <p>
-                          Inspired by ancient Indonesian royalty tradition. Made
-                          from a blend of finely ground Balinese native herbs
-                          and spices such as turmeric, sandalwood, and rice
-                          powder. Besides being useful for exfoliating, lulur is
-                          also good for evening out skin tone and contains high
-                          antioxidants. Enjoy its exotic aroma while having its
-                          benefits.
-                        </p>
-                        <p className="font-bold green">
-                          COCO & VANILLA BODY SCRUB
+                        <p className="sm-heading">BODY SCRUBS</p>
+                        <p className="font-bold green mb-1">
+                          TRADITIONAL LULUR
                         </p>
                         <p>
-                          This exfoliating, contouring and nourishing body scrub
-                          will awaken your senses with its sweet vanilla and
-                          coconut aromas. Specifically formulated to leave your
-                          skin feeling hydrated, soft, and silky.
+                          A Javanese-inspired exfoliating ritual blending
+                          turmeric, sandalwood, and fine rice powder to polish
+                          dead skin and even out your skin tone.
+                        </p>
+                        <p className="font-bold green mb-1">
+                          BALI COFFEE SCRUB
+                        </p>
+                        <p>
+                          Made with fresh local Bali coffee beans to buff away
+                          dead skin, boost circulation, and leave skin
+                          noticeably smoother and firmer.
+                        </p>
+                        <p className="font-bold green mb-1">
+                          COCONUT &amp; VANILLA SCRUB
+                        </p>
+                        <p>
+                          A rich, moisturizing scrub with warm coconut and
+                          vanilla notes to revive dull skin, leaving it soft,
+                          silky, and glowing.
                         </p>
                         <p className="font-medium green">
-                          45 min
+                          45 mins
                           <br />
-                          400 IDR
+                          IDR 450
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">ALOE VERA BODY MASK</p>
+                        <p className="sm-heading">ORGANIC ALOE BODY MASK</p>
                         <p>
-                          {`it's`} no secret that aloe vera, the original
-                          natural sunburn soother, has a variety of skin-healthy
-                          benefits. Target whatever skin issue {`you've`} got
-                          (be it irritated, discolored, or sun-damaged skin) and
-                          gentle enough to prevent dryness.
+                          Nature{`'`}s ultimate post-beach recovery: organic
+                          aloe vera calms redness, cools UV-stressed skin, and
+                          restores deep hydration.
                         </p>
                         <p className="font-medium green">
-                          30 min
+                          30 mins
                           <br />
-                          300 IDR
+                          IDR 350
                         </p>
                       </div>
+
                       <div className="col-sm-12 small italic text-center">
                         <p className="green mb-0">
                           All prices are in thousands of Rupiah and are
-                          inclusive of 15% Government Tax
+                          inclusive of Government Tax
                         </p>
                       </div>
                     </div>
                   </div>
 
+                  {/* TAB 5: NAIL CARE */}
                   <div className="tab-pane fade" id="pills-hand">
                     <div className="row">
                       <div className="col-sm-12">
                         <h2 className="treatment-heading mb24">
-                          RESHINE AND BUFF
+                          NAIL CARE — HANDS &amp; FEET
                         </h2>
                       </div>
                       <div className="col-md-7 mb30 mt-0 mx-auto text-center">
                         <p>
-                          Your hands and feet are the hardest working parts of
-                          your body, and they deserve more than just a basic
-                          manicure or pedicure. Here at Re Massage Studio, we
-                          offer hands and feet care treatments that focus on the
-                          health and well-being of these often neglected areas
-                          that go beyond mere aesthetics.
+                          <strong>More than Just Your Average Mani-Pedi</strong>
+                          <br />
+                          Our Hands &amp; Feet Care treatments focus on
+                          cleanliness, comfort, and overall wellness, helping
+                          maintain their natural strength and vitality.
+                          <br />
+                          <span className="italic green">
+                            Treatment Steps: Nail care (cleaning, trimming,
+                            basic shaping), callus cleaning (for Feet Care),
+                            massage &amp; exfoliation, milk soak, moisturizer.
+                          </span>
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">HAND CARE</p>
-                        <div className="mb30">
-                          <p>
-                            Indulge in our hand treatment that goes beyond
-                            skin-deep to give your hands luxurious care and
-                            revitalization. Your hands deserve a touch of bliss
-                            and a {`"handful"`} of rejuvenation.
-                          </p>
-                          <p className="italic green mb-0">Treatment Steps</p>
-                          <p>
-                            Nail care (trimming, basic shaping, and cuticle
-                            care) + Hand massage + Hand exfoliation + Milk hand
-                            soak + Moisturizer
-                          </p>
-                          <p className="font-medium green">60 min / 370 IDR</p>
-                        </div>
+                        <p className="sm-heading">HANDS CARE</p>
+                        <p>
+                          Complete hand wellness treatment including nail care,
+                          hand massage &amp; exfoliation, milk soak, and
+                          moisturizer.
+                        </p>
+                        <p className="font-medium green">60 mins — IDR 390</p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="sm-heading">FOOT CARE</p>
-                        <div className="mb30">
-                          <p>
-                            Step into a world of bliss and give your feet a
-                            treat with our feet treatment experience. Designed
-                            to revitalize and restore tired feet, our
-                            specialized care will leave you feeling
-                            {`"toe"-tally`} pampered and take the day!
-                          </p>
-                          <p className="italic green mb-0">Treatment Steps</p>
-                          <p>
-                            Nail care (trimming, basic shaping, and cuticle
-                            care) + Callus Removal + Feet massage + Feet
-                            exfoliation + Milk foot soak + Moisturizer
-                          </p>
-                          <p className="font-medium green">75 min / 420 IDR</p>
-                        </div>
+                        <p className="sm-heading">FEET CARE</p>
+                        <p>
+                          Complete foot wellness treatment including nail care,
+                          callus cleaning, foot massage &amp; exfoliation, milk
+                          soak, and moisturizer.
+                        </p>
+                        <p className="font-medium green">75 mins — IDR 450</p>
                       </div>
 
                       <div className="col-sm-12 mt-0 text-center">
@@ -732,164 +755,234 @@ export default function Home() {
                       <div className="col-sm-6 mb30 mt-0 text-center">
                         <p className="font-bold green">Sport Manicure</p>
                         <p>Nail trimming, basic shaping, cuticle care</p>
-                        <p className="font-medium green">45 min / 270 IDR</p>
+                        <p className="font-medium green">45 mins — IDR 290</p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
                         <p className="font-bold green">Sport Pedicure</p>
-                        <p>
-                          Nail trimming, basic shaping, cuticle care, callus
-                          removal
-                        </p>
-                        <p className="font-medium green">45 min / 290 IDR</p>
+                        <p>Nail trimming, basic shaping, callus removal</p>
+                        <p className="font-medium green">45 mins — IDR 310</p>
                       </div>
-                      {/*
-                      <div className="col-sm-6 mb30 mt-0 text-center">
-                        <p className="font-bold green">
-                          Express Manicure / Pedicure
-                        </p>
-                        <p>Nail trimming, basic shaping, regular polish</p>
-                        <p className="font-medium green">45 min / 250 IDR</p>
-                      </div>
-                      */}
 
                       <div className="col-sm-12 mb30 mt-0 text-center">
                         <p className="border-top pt-4 sm-heading">
-                          ADDITIONAL SERVICE
+                          ADDITIONAL SERVICES
                         </p>
-                        <div className="mb30">
-                          <p className="font-medium green">
-                            Regular Nail Polish
-                            <br />
-                            30 min / 130 IDR
-                            <br />
-                            Gel Nail Polish
-                            <br />
-                            30 min / 200 IDR
-                            <br />
-                            Gel Nail removal (hands/feet)
-                            <br />
-                            30 min / 100 IDR
-                          </p>
-                        </div>
+                        <p className="font-medium green">
+                          Regular Nail Polish — 30 mins / IDR 150
+                          <br />
+                          Gel Nail Polish — 30 mins / IDR 250
+                        </p>
                       </div>
+
                       <div className="col-sm-12 small italic text-center">
-                        <p className="mb-0">
-                          All additional service {`can't`} be taken
-                          individually, it must be taken either with hands or
-                          feet care
+                        <p className="mb-1">
+                          NOTE: Additional service can{`'`}t be taken
+                          individually, it must be taken either with other
+                          service.
                         </p>
                         <p className="green mb-0">
                           All prices are in thousands of Rupiah and are
-                          inclusive of 15% Government Tax
+                          inclusive of Government Tax
                         </p>
                       </div>
                     </div>
                   </div>
-
+                  {/* TAB 6: SPA RITUALS */}
                   <div className="tab-pane fade" id="pills-ritual">
                     <div className="row">
-                      <div className="col-sm-6 mx-auto mb30"><div className="d-inline-block position-relative text-white">
-  
-                        <img src="https://res.cloudinary.com/dnnrll6sl/image/upload/v1790822211/Re%20Day%20Spa%20Website/hand-applying-scrub_xblexh.jpg" className="img-fluid"/>
+                      <div className="col-sm-12">
+                        <h2 className="treatment-heading mb24">SPA RITUALS</h2>
+                      </div>
 
+                      <div className="col-sm-6 mx-auto mb30">
+                        <div className="d-inline-block position-relative text-white">
+                          <img
+                            src="https://res.cloudinary.com/dnnrll6sl/image/upload/v1790822211/Re%20Day%20Spa%20Website/hand-applying-scrub_xblexh.jpg"
+                            className="img-fluid"
+                            alt="Body Revive Spa Ritual"
+                          />
                           <div className="bottom-0 p-4 position-absolute">
                             <p className="sm-heading">Body Revive</p>
-                            <p className="">Our spa-goesrs{`'`} favourite pick! Massage is a spa essential, buy why stop there? Add a refreshing body exfoliation for that extra touch of renewal. Feel lighter, smoother, and completely refreshed from head to toe, with relaxed muiscles and soft, polished skin.</p>
+                            <p className="mb-0">
+                              Our spa-goers{`'`} favorite pick! Massage is a spa
+                              essential, but why stop there? Add a refreshing
+                              body exfoliation for that extra touch of renewal.
+                              Feel lighter, smoother, and completely refreshed
+                              from head to toe, with relaxed muscles and soft,
+                              polished skin.
+                            </p>
                           </div>
                         </div>
                       </div>
+
                       <div className="col-sm-7 mx-auto mb30 mt-0 text-center">
-                        <p className="font-medium green">105 mins <br /> 680 IDR</p>
-                        <p className="green italic mb-0">Treatment Steps</p>
-                        <p>60 mins Balinese Massage + 45 mins Body Scrub of your choice</p>
-                        <p className="ft-12 lh-base mb-0">
+                        <p className="font-medium green">
+                          105 mins <br /> IDR 750
+                        </p>
+                        <p className="green italic mb-0">Treatment Step:</p>
+                        <p>
+                          60 mins Balinese Massage + 45 mins body scrub of your
+                          choice
+                        </p>
+                        <p className="ft-12 lh-base mb-1">
                           <strong className="green">Upgrade:</strong>
                         </p>
-                        <div className="ft-12 lh-base">
-                          
+                        <div className="ft-12 lh-base mb-4">
                           <div className="row">
-                            <div className="col-md-6">Change to 90 mins Balinese Massage</div>
-                            <div className="col-md-6 green">+ 130 IDR</div>
+                            <div className="col-md-6">
+                              Change to 90 mins Balinese Massage
+                            </div>
+                            <div className="col-md-6 green">+ IDR 130</div>
                           </div>
-
                           <div className="row">
-                            <div className="col-md-6">Change to 60 mins Deep Tissue Massage</div>
-                            <div className="col-md-6 green">+ 30 IDR</div>
+                            <div className="col-md-6">
+                              Change to 60 mins Deep Tissue massage
+                            </div>
+                            <div className="col-md-6 green">+ IDR 30</div>
                           </div>
-
                           <div className="row">
-                            <div className="col-md-6">Change to 90 mins Deep Tissue Massage</div>
-                            <div className="col-md-6 green">+ 150 IDR</div>
+                            <div className="col-md-6">
+                              Change to 90 mins Deep Tissue massage
+                            </div>
+                            <div className="col-md-6 green">+ IDR 150</div>
                           </div>
                         </div>
                       </div>
+
+                      <div className="col-sm-6 mb30 mt-0 text-center">
+                        <p className="sm-heading mb-1">SUNKISSED BLISS</p>
+                        <p className="font-medium green mb-2">
+                          150 mins — IDR 1300
+                        </p>
+                        <p>
+                          Inspired by the soothing rhythm of the ocean and the
+                          warmth of the tropics, this revitalizing ritual
+                          invites you to surrender to a moment of pure
+                          relaxation. A tropical escape designed to restore your
+                          body, refresh your skin, and leave you feeling renewed
+                          from head to toe.
+                        </p>
+                        <p className="ft-12 green mb-0">
+                          <strong>Treatment Step:</strong>
+                          <br />
+                          60 mins Aromasense Massage + 30 mins Aloe body mask +
+                          30 mins Sun SOS Facial
+                        </p>
+                      </div>
+
+                      <div className="col-sm-6 mb30 mt-0 text-center">
+                        <p className="sm-heading mb-1">SUMMER GLOW</p>
+                        <p className="font-medium green mb-2">
+                          105 mins — IDR 1000
+                        </p>
+                        <p>
+                          A radiant skin renewal ritual. Inspired by the fresh,
+                          sun-kissed feeling of summer, this revitalizing ritual
+                          is designed to renew your skin and bring out its
+                          natural radiance, leaving you feeling polished,
+                          radiant, and beautifully renewed from head to toe.
+                        </p>
+                        <p className="ft-12 green mb-0">
+                          <strong>Treatment Step:</strong>
+                          <br />
+                          60 mins Re Signature Sculpting Facial + 45 mins body
+                          scrub of your choice
+                        </p>
+                      </div>
+
+                      <div className="col-sm-6 mb30 mt-0 mx-auto text-center">
+                        <p className="sm-heading mb-1">TOTALLY PAMPERED</p>
+                        <p className="font-medium green mb-2">
+                          150 mins — IDR 850
+                        </p>
+                        <p>
+                          Treat yourself to a well-deserved moment of pampering
+                          with this delightful head-to-toe care ritual. Begin
+                          your journey with our hand and feet care experience,
+                          and complete with a relaxing head massage, melting
+                          away tension and leaving you feeling wonderfully
+                          refreshed.
+                        </p>
+                        <p className="ft-12 green mb-0">
+                          <strong>Treatment Step:</strong>
+                          <br />
+                          60 mins Hands Care + 75 mins Feet Care + 15 mins
+                          Intuitive Head Massage
+                        </p>
+                      </div>
+
                       <div className="col-sm-12 small italic text-center">
                         <p className="green mb-0">
                           All prices are in thousands of Rupiah and are
-                          inclusive of 15% Government Tax
+                          inclusive of Government Tax
                         </p>
                       </div>
                     </div>
                   </div>
 
+                  {/* TAB 7: KIDDIE TREATMENTS */}
                   <div className="tab-pane fade" id="pills-kiddie">
                     <div className="row">
                       <div className="col-sm-12">
-                        <h2 className="treatment-heading mb24">KIDDIE</h2>
+                        <h2 className="treatment-heading mb24">
+                          KIDDIE TREATMENTS
+                        </h2>
                       </div>
                       <div className="col-sm-6 mb30 mt-0 text-center">
                         <p className="sm-heading">KIDDIE MASSAGE</p>
-                        <p className="font-bold green">BODY MASSAGE</p>
+                        <p className="font-bold green mb-1">BODY MASSAGE</p>
                         <p>
-                          Immune boosting massage for the little one. Relaxes
-                          and make them easier to sleep soundly at night.
+                          Gentle pressure and age-appropriate body massage for
+                          the little one to relax and sleep soundly.
                         </p>
                         <p className="font-medium green">
-                          60 / 90 min
+                          60 mins — IDR 330
                           <br />
-                          310 / 430 IDR
+                          90 mins — IDR 450
                         </p>
-                        <p className="font-bold green">FOOT MASSAGE</p>
+                        <p className="font-bold green mb-1">FOOT MASSAGE</p>
                         <p>
-                          When they walk around all day after family fun
-                          activities and need some pampering too. You can have
-                          perfect bonding time together with this massage.
+                          Soothing foot massage after a fun day of family
+                          activities in Bali.
                         </p>
                         <p className="font-medium green">
-                          30 / 60 min
+                          30 mins — IDR 170
                           <br />
-                          160 / 280 IDR
+                          60 mins — IDR 290
                         </p>
                       </div>
+
                       <div className="col-sm-6 mb30 mt-0 text-center">
                         <p className="sm-heading">KIDDIE NAIL CARE</p>
-                        <p className="font-bold green">
-                          Mini Manicure{" "}
-                          <span className="font-medium">45 min / 220 IDR</span>
+                        <p className="font-bold green mb-1">
+                          Mini Manicure (include polish)
                         </p>
-                        <p>Nails trimming & nail polish</p>
-                        <p className="font-bold green">
-                          Mini Pedicure{" "}
-                          <span className="font-medium">45 min / 220 IDR</span>
+                        <p className="font-medium green">45 mins — IDR 230</p>
+
+                        <p className="font-bold green mb-1">
+                          Mini Pedicure (include polish)
                         </p>
-                        <p>Toenails trimming & nail polish</p>
-                        <p className="font-bold green">
-                          Mini Polish{" "}
-                          <span className="font-medium">30 min / 150 IDR</span>
-                        </p>
-                        <p className="font-bold green">
-                          Mini Trimming{" "}
-                          <span className="font-medium">15 min / 100 IDR</span>
-                        </p>
+                        <p className="font-medium green">45 mins — IDR 250</p>
+
+                        <p className="font-bold green mb-1">Nail Trimming</p>
+                        <p className="font-medium green">15 mins — IDR 100</p>
                       </div>
+
                       <div className="col-sm-12 small italic text-center">
-                        <p className="mb-0">
-                          These treatments are valid for kids age 2 - 10 years
-                          old and height under 150cm (4.9 Ft)
+                        <p className="mb-1">
+                          <strong>T&amp;C for kids treatment:</strong> These
+                          treatments are valid for kids age 2 – 8 years old,
+                          using gentle pressure and age-appropriate massage
+                          techniques. Guests aged 9 years and above will be
+                          charged according to our regular massage menu. For
+                          guests under 16 years old, parental consent is
+                          required, and a parent or guardian must remain present
+                          during the treatment.
                         </p>
                         <p className="green mb-0">
                           All prices are in thousands of Rupiah and are
-                          inclusive of 15% Government Tax
+                          inclusive of Government Tax
                         </p>
                       </div>
                     </div>
@@ -926,7 +1019,6 @@ export default function Home() {
               </p>
 
               {/* BOOKING ONLINE BUTTON */}
-
               <div>
                 <a
                   href="https://widget.zenwel.com/234592772/re-day-spa?lang=en&lid=2879"
@@ -948,7 +1040,7 @@ export default function Home() {
             className="btn btn-toggle"
             onClick={() => setShowMobileMenu(true)}
           >
-            <img src="img/toggle.svg" className="img-fluid" />
+            <img src="img/toggle.svg" className="img-fluid" alt="Open menu" />
           </button>
         </div>
 
@@ -959,6 +1051,7 @@ export default function Home() {
                 <img
                   src="https://res.cloudinary.com/dnnrll6sl/image/upload/v1704902543/logo-cream_o8xrc1.svg"
                   className="logo-menu"
+                  alt="Re Massage Studio"
                 />
               </a>
             </Link>
@@ -968,7 +1061,11 @@ export default function Home() {
                 className="btn btn-for-close"
                 onClick={() => setShowMobileMenu(false)}
               >
-                <img src="img/close.svg" className="img-fluid" />
+                <img
+                  src="img/close.svg"
+                  className="img-fluid"
+                  alt="Close menu"
+                />
               </button>
             </div>
           </div>
@@ -1024,32 +1121,30 @@ export default function Home() {
             <ul className="social">
               <li>
                 <a
-                  href="https://www.facebook.com/pages/Re-Day-Spa/821996157852429"
+                  href="https://www.facebook.com/pages/Re-Massage-Studio/"
                   target="_blank"
                   className="social-link"
                   rel="noreferrer"
                 >
-                  <img src="img/ico-facebook.svg" className="img-fluid" />
+                  <img
+                    src="img/ico-facebook.svg"
+                    className="img-fluid"
+                    alt="Facebook"
+                  />
                 </a>
               </li>
               <li>
                 <a
-                  href="https://twitter.com/ReDaySpa"
+                  href="https://www.instagram.com/remassagestudio"
                   className="social-link"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <img src="img/ico-twitter.svg" className="img-fluid" />
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.instagram.com/remassagestudio/"
-                  className="social-link"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <img src="img/ico-instagram.svg" className="img-fluid" />
+                  <img
+                    src="img/ico-instagram.svg"
+                    className="img-fluid"
+                    alt="Instagram"
+                  />
                 </a>
               </li>
             </ul>
